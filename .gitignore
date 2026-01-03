@@ -22,3 +22,16 @@ Thumbs.db
 # IDE
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# AI
+ai_manager.py # If user wants to keep this local/secret, but it is code so usually logic should be committed.
+# Keeping ai_manager.py but ensuring .env is ignored (already is).
+

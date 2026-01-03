@@ -52,8 +52,13 @@ graph LR
 ## 💻 Tech Stack
 -   **Backend Core**: [Pathway](https://pathway.com/) (Python ETL)
 -   **Frontend**: Next.js 14, TailwindCSS, Framer Motion
--   **AI/RAG**: OpenAI GPT-4 / Gemini, Unstructured.io
+-   **AI Agent**: OpenAI GPT-4 / Gemini (via `ai_manager.py`)
 -   **Data Source**: Synthetic Financial Stream Generator (Faker)
+
+## ✨ New Features
+-   **3D Threat Globe**: Real-time visualization of transaction flows.
+-   **AI Investigator**: Auto-drafts follow-up emails and explains fraud reasons.
+-   **Verification Portal**: Secure external link for customer transaction verification.
 
 ---
 

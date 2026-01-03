@@ -3,6 +3,13 @@ import time
 import os
 import sys
 
+# Init AI
+try:
+    from ai_manager import AIManager
+    ai_engine = AIManager()
+except ImportError:
+    ai_engine = None
+
 # Windows compatibility mode since Pathway is Linux/WSL only
 # We will simulate the streaming engine using Python.
 
@@ -65,7 +72,10 @@ def main():
                         txn["fraud_reason"] = reason
                         txn["is_flagged"] = reason is not None
                         if txn["is_flagged"]:
-                            txn["rag_explanation"] = f"AI Analysis: {reason} violates Policy PY-2024. Recommended action: FREEZE."
+                            if ai_engine:
+                                txn["rag_explanation"] = ai_engine.generate_rag_explanation(txn, reason)
+                            else:
+                                txn["rag_explanation"] = f"Rule Violation: {reason}. (AI unavailable)"
                         else:
                             txn["rag_explanation"] = None
                             
