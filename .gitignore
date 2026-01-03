@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Pathway
+output_stream.jsonl
+transactions.jsonl
+
+# Node
+node_modules/
+npm-debug.log
+.next/
+out/
+
+# System
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

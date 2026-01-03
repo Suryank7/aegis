@@ -1,0 +1,10 @@
+pathway
+openai
+google-generativeai
+pandas
+faker
+uvicorn
+fastapi
+python-dotenv
+unstructured
+sentence-transformers
