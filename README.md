@@ -111,4 +111,3 @@ graph LR
 
 ---
 
-Made with 💙 by **Lalit** for the Future of Quant Finance.
